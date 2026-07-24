@@ -1,0 +1,24 @@
+name: amz-title-skill
+display_name: 亚马逊标题与亮点合规生成器
+version: 3.1.0
+description: 基于亚马逊2026-07-27生效的标题新规，根据ASIN、卖家精灵关键词报告、90天搜索词报告与需求匹配表，生成合规产品标题(≤75字符)与产品亮点(≤125字符)。内置16条官方规则核验、多源关键词权重算法、10项合规校验与TOP3候选对比。
+category: ecommerce
+author: hechengbo
+license: MIT
+tags:
+  - 亚马逊
+  - 标题优化
+  - Listing
+  - 跨境电商
+  - 关键词
+  - A9
+homepage: ""
+entry: SKILL.md
+tools:
+  - WebFetch
+  - Bash
+  - Read
+  - Write
+dependencies:
+  python:
+    - openpyxl

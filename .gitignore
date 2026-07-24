@@ -1,0 +1,52 @@
+# WorkBuddy internal state — do not commit
+.workbuddy/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Real data files (keep only mock/sample data in examples/data/)
+# Do not commit real Amazon reports
+*.real.xlsx
+*.real.csv
+data/
+!examples/data/
+
+# Logs
+*.log
+logs/
