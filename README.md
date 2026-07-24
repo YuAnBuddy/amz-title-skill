@@ -2,6 +2,37 @@
 
 > Amazon product title compliance generation skill based on the 2026-07-27 official title regulations.
 
+## Install & Publish
+
+### Install as a WorkBuddy skill (recommended)
+
+Clone this repo into your skills directory; WorkBuddy auto-loads it by trigger keywords:
+
+```bash
+# User-level (available across all projects)
+git clone https://github.com/<your-username>/amz-title-skill.git ~/.workbuddy/skills/amz-title-skill
+
+# Project-level (team-shared, lives inside your project repo)
+git clone https://github.com/<your-username>/amz-title-skill.git .workbuddy/skills/amz-title-skill
+```
+
+Install the runtime dependency (required to read Excel reports):
+
+```bash
+pip install openpyxl
+```
+
+### Install from the zip
+
+Download `amz-title-skill.zip`, extract the inner `amz-title-skill/` folder into `~/.workbuddy/skills/`.
+
+### Publish to a skill marketplace
+
+- **SkillHub (WorkBuddy official community market)**: in the WorkBuddy client open *Skills → Publish to SkillHub*, upload `amz-title-skill.zip`, fill in name / category / tags, and submit for review (usually 1–3 business days).
+- **ClawHub (clawhub.ai)**: sign in with GitHub, choose *Publish Skill*, upload the same `amz-title-skill.zip` (or link this repo), and submit for review.
+
+Before publishing, ensure `name` and `version` in `manifest.yaml` match the `SKILL.md` frontmatter.
+
 ## Overview
 
 This skill generates Amazon product titles (≤75 characters) and item highlights (≤125 characters) that comply with the new Amazon title requirements effective July 27, 2026.
